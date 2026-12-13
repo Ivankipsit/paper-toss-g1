@@ -1,0 +1,61 @@
+# Unity generated
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+[Uu]ser[Ss]ettings/
+[Mm]emoryCaptures/
+[Rr]ecordings/
+
+# Asset meta noise / IDE
+*.csproj
+*.unityproj
+*.sln
+*.suo
+*.tmp
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+.vs/
+.idea/
+.vscode/
+*.DotSettings.user
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Builds / packages (agents attach APKs as CI artifacts, not in git)
+*.apk
+*.aab
+*.ap_
+*.dex
+*.unitypackage
+*.app
+
+# Crash / stack dumps
+sysinfo.txt
+crashlytics-build.properties
+
+# Addressables / Burst / Packed
+ServerData/
+**/BurstCache/
+**/PackedAssets/
+
+# Never commit signing secrets
+*.keystore
+*.jks
+*.pem
+**/user.keystore
+
+# Gradle / Android local
+.gradle/
+local.properties
